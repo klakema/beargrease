@@ -1,0 +1,29 @@
+{
+  "defaults": {
+    "channel": 3,
+    "callsign": "KC0ZZQ-6",
+    "destination": "APGRWO",
+    "path": "WIDE1-1",
+    "send_path": "rf",
+    "symbol_table": "/",
+    "symbol": "p",
+    "min_interval_seconds": 30
+  },
+  "racers": [
+    {
+      "object_name": "SLED001",
+      "latitude": 45.162788,
+      "longitude": -93.337204,
+      "comment": "Sled dog team 001",
+      "timestamp": "2026-09-15T15:00:00Z"
+    },
+    {
+      "object_name": "SLED002",
+      "latitude": 45.225,
+      "longitude": -93.33,
+      "comment": "Sled dog team 002",
+      "active": true
+    }
+  ]
+}
+

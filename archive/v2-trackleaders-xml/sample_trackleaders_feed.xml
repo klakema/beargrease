@@ -1,0 +1,87 @@
+<trackleaders_aggregate_feed>
+<trackleaders_feed>
+<trackleaders_racer_ID>0</trackleaders_racer_ID>
+<message>
+        <id>2418212451</id>
+        <esn>0-2447989</esn>
+        <esnName>0-2447989</esnName>
+        <messageType>UNLIMITED-TRACK</messageType>
+        <messageDetail></messageDetail>
+        <timestamp>2026-03-16T12:44:18.000Z</timestamp>
+        <timeInGMTSecond>1773665058</timeInGMTSecond>
+        <latitude>64.50038</latitude>
+        <longitude>-165.40660</longitude>
+        <batteryState>GOOD</batteryState>
+    <elevation>-1.000000</elevation>
+</message>
+<message>
+        <id>2418210931</id>
+        <esn>0-2447989</esn>
+        <esnName>0-2447989</esnName>
+        <messageType>UNLIMITED-TRACK</messageType>
+        <messageDetail></messageDetail>
+        <timestamp>2026-03-16T12:39:20.000Z</timestamp>
+        <timeInGMTSecond>1773664760</timeInGMTSecond>
+        <latitude>64.50049</latitude>
+        <longitude>-165.40652</longitude>
+        <batteryState>GOOD</batteryState>
+    <elevation>-1.000000</elevation>
+</message>
+<message>
+        <id>2418175354</id>
+        <esn>0-2447989</esn>
+        <esnName>0-2447989</esnName>
+        <messageType>NEWMOVEMENT</messageType>
+        <messageDetail></messageDetail>
+        <timestamp>2026-03-16T10:00:54.000Z</timestamp>
+        <timeInGMTSecond>1773655254</timeInGMTSecond>
+        <latitude>64.56339</latitude>
+        <longitude>-164.07956</longitude>
+        <batteryState>GOOD</batteryState>
+    <elevation>-1.000000</elevation>
+</message>
+<message>
+        <id>2418152304</id>
+        <esn>0-2447989</esn>
+        <esnName>0-2447989</esnName>
+        <messageType>UNLIMITED-TRACK</messageType>
+        <messageDetail></messageDetail>
+        <timestamp>2026-03-16T07:33:23.000Z</timestamp>
+        <timeInGMTSecond>1773646403</timeInGMTSecond>
+        <latitude>64.70003</latitude>
+        <longitude>-163.58185</longitude>
+        <batteryState>GOOD</batteryState>
+    <elevation>-1.000000</elevation>
+</message>
+</trackleaders_feed>
+
+<trackleaders_feed>
+<trackleaders_racer_ID>1</trackleaders_racer_ID>
+<message>
+        <id>2418211209</id>
+        <esn>0-2424201</esn>
+        <esnName>0-2424201</esnName>
+        <messageType>UNLIMITED-TRACK</messageType>
+        <messageDetail></messageDetail>
+        <timestamp>2026-03-16T12:40:19.000Z</timestamp>
+        <timeInGMTSecond>1773664819</timeInGMTSecond>
+        <latitude>64.50040</latitude>
+        <longitude>-165.40649</longitude>
+        <batteryState>GOOD</batteryState>
+    <elevation>-1.000000</elevation>
+</message>
+<message>
+        <id>2418208280</id>
+        <esn>0-2424201</esn>
+        <esnName>0-2424201</esnName>
+        <messageType>UNLIMITED-TRACK</messageType>
+        <messageDetail></messageDetail>
+        <timestamp>2026-03-16T12:30:26.000Z</timestamp>
+        <timeInGMTSecond>1773664226</timeInGMTSecond>
+        <latitude>64.50039</latitude>
+        <longitude>-165.40652</longitude>
+        <batteryState>GOOD</batteryState>
+    <elevation>-1.000000</elevation>
+</message>
+</trackleaders_feed>
+</trackleaders_aggregate_feed>

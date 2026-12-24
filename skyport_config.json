@@ -1,0 +1,46 @@
+{
+  "aprsis": {
+    "host": "noam.aprs2.net",
+    "port": 14580,
+    "login_callsign": "KC0ZZQ-6",
+    "server_filter": "b/KB3PLX-10",
+    "idle_timeout_seconds": 90
+  },
+  "filter": {
+    "allowed_sources": ["KB3PLX-10"],
+    "allowed_entries": [],
+    "ignore_sources": ["KC0ZZQ-6"],
+    "allowed_kinds": ["object", "item"],
+    "object_prefix": "JB",
+    "object_regex": "^JB[0-9A-Z -]{1,7}$",
+    "bbox": {
+      "min_lat": 46.5,
+      "max_lat": 48.3,
+      "min_lon": -92.6,
+      "max_lon": -89.4
+    }
+  },
+  "graywolf": {
+    "api": "http://127.0.0.1:8080/api",
+    "username": "admin",
+    "state_file": "~/.local/state/beargrease-aprsis-state.json"
+  },
+  "defaults": {
+    "channel": 3,
+    "callsign": "KC0ZZQ-6",
+    "destination": "APGRWO",
+    "path": "WIDE1-1,NOGATE",
+    "send_path": "rf",
+    "symbol_table": "/",
+    "symbol": "p",
+    "overlay": "",
+    "override_symbol": false,
+    "position_format": "compressed",
+    "ambiguity": 0,
+    "max_comment_length": 67,
+    "min_interval_seconds": 6,
+    "min_move_meters": 25,
+    "refresh_seconds": 1800,
+    "delete_on_kill": true
+  }
+}

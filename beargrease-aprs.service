@@ -1,0 +1,22 @@
+[Unit]
+Description=Beargrease Skyport APRS-IS to GrayWolf RF Bridge
+After=network-online.target graywolf.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=keith
+WorkingDirectory=/home/keith/source/beargrease
+# Put GRAYWOLF_PASSWORD=... in /etc/default/beargrease-aprs (chmod 600)
+EnvironmentFile=-/etc/default/beargrease-aprs
+ExecStart=/usr/bin/python3 -u /home/keith/source/beargrease/beargrease_aprsis_to_graywolf.py \
+    --config /home/keith/source/beargrease/skyport_config.json \
+    --adopt-existing \
+    --transmit
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

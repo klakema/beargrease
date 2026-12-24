@@ -1,0 +1,34 @@
+{
+  "feed": {
+    "url": "",
+    "headers": {},
+    "timeout_seconds": 20,
+    "elevation_unit": "meters",
+    "max_age_seconds": 0
+  },
+  "defaults": {
+    "channel": 3,
+    "callsign": "KC0ZZQ-6",
+    "destination": "APGRWO",
+    "path": "WIDE1-1",
+    "send_path": "rf",
+    "symbol_table": "/",
+    "symbol": "p",
+    "position_format": "compressed",
+    "min_interval_seconds": 30,
+    "object_prefix": "BG-",
+    "zero_pad_id": 3
+  },
+  "roster": {
+    "0": {
+      "object_name": "BG-000",
+      "name": "Team 0",
+      "active": true
+    },
+    "1": {
+      "object_name": "BG-001",
+      "name": "Team 1",
+      "active": true
+    }
+  }
+}

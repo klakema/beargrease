@@ -1,0 +1,19 @@
+# aprsc 2.1.15-g6759829 24 Dec 2026 15:00:00 GMT T2NORTH 127.0.0.1:14580
+# Valid uncompressed Beargrease Object from Kevin (KB3PLX-10) near Two Harbors / Billy's
+KB3PLX-10>APRS,TCPIP*,qAC,T2NORTH:;JB001    *241500z4701.50N/09140.20Wp/A=000850 Bib1 ETA Two Harbors 15:30
+# Newer update for JB001 (should coalesce and replace the earlier JB001 above)
+KB3PLX-10>APRS,TCPIP*,qAC,T2NORTH:;JB001    *241505z4703.25N/09138.10Wp/A=000910 Bib1 ETA Two Harbors 15:25
+# Valid uncompressed Beargrease Object with alternate-table overlay '2' (e.g. sweep/checkpoint)
+KB3PLX-10>APRS,TCPIP*,qAC,T2NORTH:;JB014    *241505z4735.12N209051.40WpBib14 ETA Sawbill 16:10
+# Valid APRS Item from KB3PLX-10
+KB3PLX-10>APRS,TCPIP*,qAC,T2NORTH:)JB022!4745.00N/09020.50WpBib22 ETA Trail Center 17:05
+# Killed Object (scratched/finished team)
+KB3PLX-10>APRS,TCPIP*,qAC,T2NORTH:;JB099    _241505z4745.00N/09020.50WpScratched
+# Stray packet from another station (MUST BE DROPPED)
+N0CALL-9>APRS,TCPIP*,qAC,T2NORTH:;JB007    *241505z4710.00N/09130.00WpImposter object
+# Self-echo packet from Skyport (MUST BE DROPPED)
+KC0ZZQ-6>APGRWO,WIDE1-1,qAR,W0TEST:;JB001    *241505z4703.25N/09138.10WpSelf echo
+# Wrong prefix from KB3PLX-10 (MUST BE DROPPED)
+KB3PLX-10>APRS,TCPIP*,qAC,T2NORTH:;TEST01   *241505z4703.25N/09138.10WpNot a JB object
+# Out-of-bounds coordinates from KB3PLX-10 (Alaska, MUST BE DROPPED)
+KB3PLX-10>APRS,TCPIP*,qAC,T2NORTH:;JB055    *241505z6430.00N/16524.00WpWrong race
